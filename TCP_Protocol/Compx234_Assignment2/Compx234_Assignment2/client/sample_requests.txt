@@ -1,0 +1,12 @@
+P Manchester-United 20
+P Liverpool 19
+P Arsenal 31
+P Everton 9
+P Manchester-City 9
+R Liverpool
+R Arsenal
+P Arsenal 13
+G Arsenal
+P Arsenal 13
+G Manchester-United
+R Manchester-United
